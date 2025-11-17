@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  hospital-backend:
+    build: .
+    ports:
+      - "8081:8081"   
+    volumes:
+      - backend_data:/app/data
+volumes:
+  backend_data:
